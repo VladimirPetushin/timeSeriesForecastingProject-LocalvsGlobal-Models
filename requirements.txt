@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+sktime
+statsmodels
+tslearn
+scikit-learn
+catboost

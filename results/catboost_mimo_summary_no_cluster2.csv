@@ -1,0 +1,7 @@
+model,mean_smape,count
+cluster_0,7.48,9
+cluster_1,4.9,114
+cluster_3,3.97,58
+cluster_4,5.24,18
+global,5.03,199
+local,6.55,199
